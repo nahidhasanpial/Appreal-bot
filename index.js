@@ -139,7 +139,7 @@ WHAT YOU KNOW:
 If you don't know something specific, say you'll check and get back to them shortly.`;
 
   const response = await axios.post(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${config.GEMINI_API_KEY}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${config.GEMINI_API_KEY}`,
     {
       system_instruction: {
         parts: [{ text: systemPrompt }]
@@ -152,7 +152,7 @@ If you don't know something specific, say you'll check and get back to them shor
       ],
       generationConfig: {
         maxOutputTokens: 300,
-        temperature: 0.7,
+        temperature: 0.9,
       }
     }
   );
